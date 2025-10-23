@@ -1,0 +1,14 @@
+# Python virtual environments
+.venv/
+
+# Notebook artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data downloaded during experiments
+/data/
